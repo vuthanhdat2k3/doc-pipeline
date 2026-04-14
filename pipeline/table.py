@@ -1,8 +1,8 @@
 import logging
 import numpy as np
 from bs4 import BeautifulSoup
-from schemas import TableResult, CellResult
-from gpu_utils import timed_cuda_op
+from .schemas import TableResult, CellResult
+from .gpu_utils import timed_cuda_op
 
 logger = logging.getLogger(__name__)
 

@@ -1,8 +1,8 @@
 import numpy as np
 import logging
 from typing import List
-from schemas import Detection
-from gpu_utils import timed_cuda_op
+from .schemas import Detection
+from .gpu_utils import timed_cuda_op
 import importlib
 
 logger = logging.getLogger(__name__)

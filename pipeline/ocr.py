@@ -1,8 +1,8 @@
 import logging
 import numpy as np
 from typing import List, Optional
-from schemas import OCRResult
-from gpu_utils import timed_cuda_op
+from .schemas import OCRResult
+from .gpu_utils import timed_cuda_op
 from pathlib import Path
 
 logger = logging.getLogger(__name__)

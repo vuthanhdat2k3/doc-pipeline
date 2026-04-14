@@ -1,7 +1,7 @@
 import logging
 import numpy as np
 from typing import List, Dict
-from schemas import PageResult, ElementResult, Detection, OCRResult, TableResult
+from .schemas import PageResult, ElementResult, Detection, OCRResult, TableResult
 from sklearn.cluster import KMeans
 
 logger = logging.getLogger(__name__)
@@ -118,6 +118,9 @@ class ResultAssembler:
         
         for idx, e in enumerate(final_list):
             e.reading_order = idx
+            
+        elements.clear()
+        elements.extend(final_list)
 
     def stitch_multi_page_tables(self, page_results: List[PageResult]) -> List[PageResult]:
         """
