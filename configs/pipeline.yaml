@@ -1,0 +1,19 @@
+dpi: 150
+layout_imgsz: 1024
+layout_conf_threshold: 0.25
+layout_iou_threshold: 0.45
+ocr_batch_size: 16
+page_batch_size: 4
+orientation_min_angle: 2.0
+orientation_confidence_threshold: 0.85
+trt_fp16: true
+trt_workspace_gb: 2
+
+paths:
+  layout_model_dir: "models/"
+  det_model_dir: "models/ch_PP-OCRv5_det_infer/"
+  rec_model_dir: "models/ch_PP-OCRv5_rec_infer/"
+  cls_model_dir: "models/ch_ppocr_mobile_v2.0_cls_infer/"
+  slanet_model_dir: "models/en_ppstructure_mobile_v2.0_SLANet_infer/"
+  layout_engine: "models/doclayout_yolo_fp16.engine"
+  vi_dict: "configs/vi_dict.txt"

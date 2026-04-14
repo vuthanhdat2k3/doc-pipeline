@@ -1,0 +1,14 @@
+PyMuPDF==1.25.0
+paddlepaddle-gpu==2.6.1
+paddleocr>=3.0.0
+# ultralytics has dependencies that may conflict but we enforce core
+ultralytics==8.3.0
+doclayout-yolo
+numpy<2.0.0
+beautifulsoup4==4.12.3
+scikit-learn
+pydantic>=2.0.0
+opencv-python
+tensorrt==8.6.1
+pytest
+PyYAML

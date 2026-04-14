@@ -1,0 +1,20 @@
+[project]
+name = "doc-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4==4.12.3",
+    "doclayout-yolo>=0.0.4",
+    "numpy<2.0.0",
+    "opencv-python>=4.11.0.86",
+    "paddleocr>=3.0.0",
+    "paddlepaddle-gpu==2.6.1",
+    "pydantic>=2.0.0",
+    "pymupdf==1.25.0",
+    "pytest>=9.0.3",
+    "pyyaml>=6.0.2",
+    "scikit-learn>=1.7.2",
+    "ultralytics==8.3.0",
+]
